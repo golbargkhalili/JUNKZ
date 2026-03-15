@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head> 
+    <title>Flotsam & Jetsam</title>
+</head>
+
+<body> 
+    <style>
+        body {
+            background-color: black;
+        }
+    </style>
+    <divno1>
+        <p class="para">I just bipped right on the highway
+        </p>   
+         <style> 
+    .para{
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        height: 200px;
+
+        color: blue;
+        font-size: 204px;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-weight: bolder;
+        border: 99px solid red;
+        background-color: black;
+    }
+     </style>
+    </divno1>
+  
+    <div>
+       <svg>    
+        <polygon points="100,10 40,198 190,78 10,78 160,198"
+  style="fill:blue;
+  stroke:red;
+  stroke-width:60px;
+  fill-rule:evenodd;" />
+       </svg>
+       <style>
+        svg{
+            height: 500px;
+            width: 500px;
+            display: flex;
+            margin-left: auto;
+            margin-right: auto;
+            border: 200px solid blue;
+            background-color: black;
+        }
+    </div>
+</body>
+
+</html>

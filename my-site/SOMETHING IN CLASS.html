@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html> 
+    <div class="container">
+    <div class="rectangle"></div>
+    <div class="circle"></div>
+    <style>
+        .container {
+    display: grid;
+    grid-template-areas: "overlap"; 
+    width: 1200px;
+    height: 1100px;
+}
+
+.rectangle {
+    grid-area: overlap; 
+    background-color: blue;
+    width: 1150px;
+    height: 1800px;
+    z-index: 10;
+}
+
+.circle {
+    grid-area: overlap;
+    background-color: red;
+    width: 1160px;
+    height: 1160px;
+    border-radius: 50%;
+    z-index: 20;
+    place-self: end center; 
+}
+
+</div>
+
+</html>
